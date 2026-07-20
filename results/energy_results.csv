@@ -1,0 +1,7 @@
+Algorithm,Dataset,Energy_J
+FloydWarshall,small,190.07264261147236
+BellmanFord,small,158.3651363413642
+FloydWarshall,medium,1142.5998996176183
+BellmanFord,medium,448.56812682919843
+FloydWarshall,large,14517.245342228045
+BellmanFord,large,3821.6806056395367

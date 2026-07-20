@@ -1,0 +1,7 @@
+Algorithm,Dataset,Time_s
+FloydWarshall,small,0.13331389427185059
+BellmanFord,small,0.04126286506652832
+FloydWarshall,medium,3.4861724376678467
+BellmanFord,medium,0.9067764282226562
+FloydWarshall,large,72.74213290214539
+BellmanFord,large,19.120840311050415
